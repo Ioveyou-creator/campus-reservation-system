@@ -83,7 +83,7 @@ streamlit run app.py
 
 ## 5. Streamlit Community Cloud 배포 방법
 
-1. 프로젝트를 Public GitHub 저장소에 Push합니다. (`.streamlit/secrets.toml`은 `.gitignore`에 의해 제외됩니다.)
+1. 프로젝트를 Public GitHub 저장소에 Push합니다.
 2. [Streamlit Community Cloud](https://share.streamlit.io/)에 GitHub 계정으로 로그인 후 **Create app**을 클릭합니다.
 3. 저장소, 브랜치(`main`), 메인 파일 경로(`app.py`)를 선택합니다.
 4. **Advanced settings → Secrets** 항목에 위 `.streamlit/secrets.toml` 내용과 동일하게 `[tidb]` 접속 정보를 입력한 뒤 **Deploy**를 클릭합니다.
